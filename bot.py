@@ -188,7 +188,7 @@ log = logging.getLogger("bot")
 #  CONFIG
 # ══════════════════════════════════════════════════════════════════════════════
 
-TOKEN = "8893820198:AAGH8wDrOv4Ejvxuj7yrRdv__vgYmJwcY-g" 
+TOKEN = "9196742674:AAGMQ4ARfd5ou47Wp4lJBS6YfoHDXEjQNVw" 
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
 BASE_DIR   = os.path.dirname(os.path.abspath(__file__))
